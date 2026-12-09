@@ -83,10 +83,7 @@ footer{color:var(--ink2);font-size:12px;text-align:center;padding:24px}
 .mtg:before{content:'';position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,#a85220,#e46a93)}
 .mtg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:6px}
 .mtg-head .ttl{margin:2px 0 0}
-.mtg-days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;align-items:start}
-.mweek .wk{font:600 11px "Open Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--acc);padding-top:16px}
-.mweek:first-child .mday:first-of-type,.mweek:last-child .mday:first-of-type{padding-top:8px}
-@media(max-width:800px){.mtg-days{grid-template-columns:1fr}}
+.mtg-days{max-width:760px}
 .mday{padding-top:14px}
 .mday-h{display:flex;align-items:baseline;gap:10px;border-bottom:1px solid var(--line);padding-bottom:8px}
 .mday-h .dw{font:600 11px "Open Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
@@ -140,46 +137,10 @@ footer{color:var(--ink2);font-size:12px;text-align:center;padding:24px}
 </div>
 
 <section class="card mtg" id="meetings">
- <div class="mtg-head"><div><div class="eyebrow">Calendar · Next 2 weeks</div><h2 class="ttl">Upcoming meetings</h2></div><div class="small">From Google Calendar · snapshot as of Dec 9, 1:30 PM ET · all times ET</div></div>
+ <div class="mtg-head"><div><div class="eyebrow">Calendar · Next 6 weeks</div><h2 class="ttl">Upcoming recruitment partner meetings</h2></div><div class="small">From Google Calendar · snapshot as of Dec 9, 1:40 PM ET · all times ET</div></div>
  <div class="mtg-days">
-  <div class="mweek"><div class="wk">This week · Dec 9–11</div>
-  <div class="mday"><div class="mday-h"><span class="dw">Wed</span><span class="dd">Dec 9</span><span class="today">Today</span></div>
-   <div class="mrow"><div class="mtime">2:00–2:30 PM</div><div><div class="mtitle">Pankaj / Katie</div><div class="mwho">With Pankaj</div></div></div>
-  </div>
-  <div class="mday"><div class="mday-h"><span class="dw">Thu</span><span class="dd">Dec 10</span></div>
-   <div class="mrow"><div class="mtime">10:30–11:15 AM</div><div><div class="mtitle">Mohsin / Katie</div><div class="mwho">With Mohsin</div></div></div>
-   <div class="mrow"><div class="mtime">12:00–12:15 PM</div><div><div class="mtitle">Kyle Bergquist’s Zoom Meeting</div><div class="mwho">With Kyle, Mackenzie, Nisha</div></div></div>
-  </div>
-  <div class="mday"><div class="mday-h"><span class="dw">Fri</span><span class="dd">Dec 11</span></div>
-   <div class="mrow"><div class="mtime">1:00–2:00 PM</div><div><div class="mtitle">Reputable – Weekly Review &amp; Retro</div><div class="mwho">Reputable team</div></div></div>
-  </div>
-  </div>
-  <div class="mweek"><div class="wk">Next week · Dec 14–18</div>
-  <div class="mday"><div class="mday-h"><span class="dw">Mon</span><span class="dd">Dec 14</span></div>
-   <div class="mrow"><div class="mtime">12:00–1:00 PM</div><div><div class="mtitle">Weekly GTM kick off call</div><div class="mwho">Reputable team</div></div></div>
-   <div class="mrow"><div class="mtime">1:00–2:00 PM</div><div><div class="mtitle">Product Planning Meeting</div><div class="mwho">Reputable team</div></div></div>
-  </div>
-  <div class="mday"><div class="mday-h"><span class="dw">Tue</span><span class="dd">Dec 15</span></div>
-   <div class="mrow"><div class="mtime">10:30–11:00 AM</div><div><div class="mtitle">Nisha &lt;&gt; Katie</div><div class="mwho">With Nisha</div></div></div>
-   <div class="mrow"><div class="mtime">11:30 AM–12:00 PM</div><div><div class="mtitle">Mackenzie/Katie Sync</div><div class="mwho">With Mackenzie</div></div></div>
-   <div class="mrow"><div class="mtime">12:00–1:00 PM</div><div><div class="mtitle">Sales/Ops Weekly Sync</div><div class="mwho">With Mackenzie, Kyle, Nisha, Pankaj</div></div></div>
-   <div class="mrow"><div class="mtime">1:00–2:00 PM</div><div><div class="mtitle">Reputable – Weekly Planning Session</div><div class="mwho">Reputable team</div></div></div>
-   <div class="mrow"><div class="mtime">2:00–2:45 PM</div><div><div class="mtitle">Mohsin / Katie</div><div class="mwho">With Mohsin</div></div></div>
-  </div>
   <div class="mday"><div class="mday-h"><span class="dw">Wed</span><span class="dd">Dec 16</span></div>
-   <div class="mrow"><div class="mtime">11:00–11:30 AM</div><div><div class="mtitle">Shawn Wells and Katie Moore<span class="mtag rec">Interview guest</span></div><div class="mwho">With Shawn Wells</div></div></div>
-   <div class="mrow"><div class="mtime">12:00–12:15 PM</div><div><div class="mtitle">Sales Standup Call</div><div class="mwho">With Pankaj, Mackenzie, Nisha, Kyle</div></div></div>
-   <div class="mrow"><div class="mtime">2:00–3:00 PM</div><div><div class="mtitle">Pankaj / Katie</div><div class="mwho">With Pankaj</div></div></div>
-   <div class="mrow"><div class="mtime">3:00–3:30 PM</div><div><div class="mtitle">Partnership intro: Reputable Health and Hugh &amp; Grace<span class="mtag ext">External guest</span></div><div class="mwho">With Sara Jensen (Hugh &amp; Grace)</div></div></div>
-  </div>
-  <div class="mday"><div class="mday-h"><span class="dw">Thu</span><span class="dd">Dec 17</span></div>
-   <div class="mrow"><div class="mtime">12:00–12:15 PM</div><div><div class="mtitle">Kyle Bergquist’s Zoom Meeting</div><div class="mwho">With Kyle, Pankaj, Mackenzie, Nisha</div></div></div>
-   <div class="mrow"><div class="mtime">2:00–3:00 PM</div><div><div class="mtitle">GTM biweekly Meeting</div><div class="mwho">Reputable team</div></div></div>
-  </div>
-  <div class="mday"><div class="mday-h"><span class="dw">Fri</span><span class="dd">Dec 18</span></div>
-   <div class="mrow"><div class="mtime">12:00–1:00 PM</div><div><div class="mtitle">Peptide Weekly Retro</div><div class="mwho">With Mackenzie, Kyle, Pankaj, Nisha</div></div></div>
-   <div class="mrow"><div class="mtime">1:00–2:00 PM</div><div><div class="mtitle">Reputable – Weekly Review &amp; Retro</div><div class="mwho">Reputable team</div></div></div>
-  </div>
+   <div class="mrow"><div class="mtime">3:00–3:30 PM</div><div><div class="mtitle">Hugh &amp; Grace<span class="mtag ext">Partnership intro</span></div><div class="mwho">With Sara</div></div></div>
   </div>
  </div>
 </section>
